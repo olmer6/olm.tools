@@ -1,0 +1,1 @@
+<?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/modules/olm.tools/admin/olm_tools_admin.php");?>
